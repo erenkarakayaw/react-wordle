@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+body {
+    background-color: rgb(19, 18, 18);
+}
+
+#cell {
+  user-select: none;       /* Metni seçmeyi engeller */
+  -webkit-user-select: none; /* Chrome, Safari */
+  -moz-user-select: none;    /* Firefox */
+  -ms-user-select: none;     /* IE/Edge */
+}
+
+#cell::selection {
+    background: transparent;
+    color: inherit; /* metin rengi değişmesin */
+}
+#cell::-moz-selection { /* Firefox için */
+    background: transparent;
+    color: inherit;
+}
